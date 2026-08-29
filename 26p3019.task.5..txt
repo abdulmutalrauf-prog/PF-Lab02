@@ -1,0 +1,20 @@
+
+
+
+
+
+
+
+  #include <stdio.h>
+
+int main() {
+     float celsius = 37.5;
+    float fahrenheit = (celsius * 9/5) + 32.0;
+    float kelvin = celsius + 273.15;
+    printf("================= TEMPERATURE CONVERSION ================");
+    printf("Temperature in celsius%:\t.2f\n",celsius);
+    printf("Temperature in fahrenheit:\t%.2f\n",fahrenheit);
+    printf("Temperature in kelvin:\t%.2f\n",kelvin);
+    printf("=======================================================");
+    return 0;
+}

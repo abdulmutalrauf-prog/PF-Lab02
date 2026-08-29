@@ -1,0 +1,23 @@
+
+
+
+
+
+
+
+    int main() {
+    printf("FAST-NUCES STUDENT PROFILE CARD");
+            
+    int batch = 2026;
+    char section = 'A';
+    float test  = 85.5;
+    double tuition = 1498500.50;
+    printf("Batch year:\t%d\n",batch);
+    printf("Section:\t%c\n",section);
+    printf("Test score:\t%f\n",test);
+    printf("Semester Fee:\t%lf\n",tuition);
+    printf("Motto:\t\t Small daily steps lead to big success");
+
+
+    return 0;
+}

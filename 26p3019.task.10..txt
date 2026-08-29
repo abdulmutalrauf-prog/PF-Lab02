@@ -1,0 +1,28 @@
+
+
+
+
+
+  int main() {
+    float PF  = 88.0;
+    int h = 3;
+    float CAG = 76.5;
+    int ch = 3;
+    float AP = 82.0;
+    int c_h = 2;
+    float TWS = (88.0 * 3) + (76.5 * 3) + (82.0 * 2);
+    int TH = 3 + 3 + 2;
+    float WAP = TWS/TH;
+    printf("===================SEMESTER ACADRMIC REPORT==================\n");
+    printf("Course\t\t\tCredit Hours \t\t Obtained Marks\n");
+    printf("-------------------------------------------------------\n");
+    printf("Programming Fund.\t\t%d\t\t%.2f\n",h,PF);
+    printf("Calculus\t\t\t%d\t\t%.2f\n",ch,CAG);
+    printf("Applied Physics\t\t%d\t\t%.2f\n",c_h,AP);
+    printf("-------------------------------------------------------\n");
+    printf("TOtal Credits:\t%d\t\t Weight Average:\t%.2f%\n",TH,WAP);
+    printf("=======================================================\n");
+    
+
+    return 0;
+}

@@ -1,0 +1,39 @@
+
+
+
+
+
+
+   #include <stdio.h>
+
+int main() {
+    
+    int T = 3;
+    float P = 60.00;
+    int S = 4;
+    float UP = 40.50;
+    int CR = 2;
+    float U_P = 120.00;
+    float TS = 3 * 60.00;
+    float SUP = 4 * 40.50;
+    float CRU_P = 2 * 120.00;
+    float BS = (3 * 60.00) + (4 * 40.50) + (2 * 120.00);
+    float GST = 0.16 * BS;
+    float FPA = BS + GST;
+    printf("================== FAST CAFETERIA RECEIPT ===================\n");
+    printf("Item\t\t Qty \t\t Unit Price(PKR) \t Subtotal (PKR)\n");
+    printf("-------------------------------------------------------\n");
+    printf("Tea  \t\t\t%d\t\t\t%.2f\t\t\t%.2f\n",T,P,TS);
+    printf("Samosa  \t\t%d\t\t\t%.2f  \t\t\t%.2f\n",S,UP,SUP);
+    printf("chicken Roll\t%d \t\t\t %.2f\t\t\t%.2f\n",CR,U_P,CRU_P);
+    printf("----------------------------------------------------\n");
+    printf("Subtotal:\t\t\t\t\tPKR%.2f\n",BS);
+    printf("GST:\t\t\t\t\t\tPKR%.2f\n",GST);
+    printf("-------------------------------------------------------\n");
+    printf("Grand Total:\t\t\t\tPKR%.2f\n",FPA);
+    printf("================ THANK YOU FOR YOUR VISIT================");
+
+    
+
+    return 0;
+}

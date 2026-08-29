@@ -1,0 +1,27 @@
+
+
+
+
+
+
+
+
+#include <stdio.h>
+
+
+
+int main() {
+   char section = 'A';
+    int year = 42;
+    float ratio = 3.141590;
+    double score = 98.765432;
+    printf("Type Name \t Variable Value \t Size in Memory\n");
+    printf("---------------------------------------------------\n");
+    printf("char\t\t\t%c\t\t\t\t\t\t1byte\n",section);
+    printf("int\t\t\t\t%d\t\t\t\t\t\t4byte\n",year);
+    printf("float\t\t%f\t\t\t\t\t4byte\n",ratio);
+    printf("double\t\t%lf\t\t\t\t\t8byte\n",score);
+    printf("--------------------------------------------------\n");
+    return 0;
+
+}

@@ -1,0 +1,27 @@
+
+
+
+
+
+
+   #include <stdio.h>
+
+
+
+int main() {
+     double S = 85000.00;
+     double HRA = 0.20 * S;
+     double MA = 0.10 * S;
+     double GS = S + HRA + MA;
+     double ITD = 0.05 * GS;
+     double NS = GS - ITD;
+    printf("=================MONTHLY SALARY SLIP ===================\n");
+    printf("Basic Salary:\t\tPKR%.2lf\n",S);
+    printf("House Rent Allowance(20%):\tPKR%.2lf\n",HRA);
+    printf("Medical Allowance(10%):  \tPKR%.2lf\n",MA);
+    printf("-------------------------------------------------------\n");
+    printf("Gross Salary:\t\tPKR%.2lf\n",GS);
+    printf("Tax DEduction(5%):\t\tPKR%.2lf\n",ITD);
+    printf("-------------------------------------------------------\n");printf("Net Payable Salary:\t\tPKR%.2lf\n",NS);
+    return 0;
+}

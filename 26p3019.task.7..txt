@@ -1,0 +1,24 @@
+
+
+
+
+
+
+
+ #include <stdio.h>
+
+int main() {float vi = 12.5;
+    float a = 3.2;
+    float t = 6.0;
+    float vf = vi + (a * t);
+    float s = (vi * t) + (0.5 * a * t * t);
+    printf("====================kinematic parameters===================\n");
+    printf("initial velocity (vi):\t%.2f\n",vi);
+    printf("acceleration (a):\t%.2f\n",a);
+    printf("time elapsed (t):\t%.2f\n",t);
+    printf("--------------------------------------------------\n");
+    printf("calculated final velocity (vf):\t%.2f\n",vf);
+    printf("calculated distance (s):\t%.2f\n",s);
+    printf("========================================================");
+    return 0;
+}
